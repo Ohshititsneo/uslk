@@ -1,0 +1,12 @@
+App(
+    appid="unsaflok",
+    name="Unsaflok Demo",
+    apptype=FlipperAppTypeExternal,
+    entry_point="unsaflok_app_main",
+    stack_size=2 * 1024,
+    icon="unsaflok_icon",
+    category="NFC",
+    author="ohshi",
+    version="1.0",
+    description="Educational Saflok detection demo"
+)
